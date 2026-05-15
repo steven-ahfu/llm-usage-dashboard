@@ -9,12 +9,12 @@ Python script that walks `~/.claude/`, `~/.codex/`, etc., dumps unified JSON, an
 
 ## Included Metric Breakouts
 
-| `1` Overview | Totals, top providers, 14-day spark, message + session counts |
-| `2` Providers | Per-tool token/cost/session breakdown |
-| `3` Daily | Daily and day over day recent usage trends |
-| `4` Projects | Which repos burned the most tokens |
-| `5` Models | Cost and token share per model |
-| `6` Savings | Tracks and compares effectiveness of token savings techniques |
+- `1` Overview — Totals, top providers, 14-day spark, message and session counts
+- `2` Providers — Per-tool token, cost, and session breakdown
+- `3` Daily — Daily and day-over-day recent usage trends
+- `4` Projects — Repos that burned the most tokens
+- `5` Models — Cost and token share per model
+- `6` Savings — Tracks and compares token savings techniques
 
 ## Quick Setup
 
