@@ -1,0 +1,11 @@
+context.md
+.env
+.llm-dashboard.env
+node_modules/
+usage_metrics/dashboard/node_modules/
+usage_metrics/dashboard/bun.lock
+usage_metrics/dashboard/bun.lockb
+usage_metrics/output.json
+usage_metrics/*-usage.json
+__pycache__/
+.pytest_cache/
