@@ -1,6 +1,6 @@
 # LLM Usage Dashboard
 
-Terminal dashboard that visualizes token usage, ai provider costs, sessions, across all your projects and looks pretty cool too. 
+Terminal dashboard that visualizes token usage, ai provider costs, sessions, across all your projects and looks pretty cool 🤓. 
 
 Python script that walks `~/.claude/`, `~/.codex/`, etc., dumps unified JSON, and hands it to a Bun/OpenTUI dashboard.
 
